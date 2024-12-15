@@ -29,3 +29,19 @@ FractalWorldSet Setting:
 -Fractal_Power3d: Used for 3d fractals like the mandelbulb. I don't even understand how this works, but it was part of the math, so I added it lol
 
 -Fractal_Initial_Height_Offset: Used for HeightGenerator to determine how high the terrain starts at. The height is Offset + iterations.
+
+FractalWorldFind:
+
+-MinecraftCoords: Takes in 2 complex coordinates and translates them to Minecraft coordinates.
+
+-ComplexCoords: Takes in 2 Minecraft coordinates and translates them to Complex coordinates.
+
+-TpToScale: Teleports you to a different scale proportional to where you currently are.
+
+FractalWorldGet Settings: puts all of your relevant fractal settings in chat to you which you are using.
+
+FractalWorldGet Mode: puts the combination of fractal modes in chat to you which you are using.
+
+FractalWorldCreateRandom Fractal_Settings: sets all of your relevant fractal settings to random numbers and calls FractalWorldGet Settings.
+
+FractalWorldCreateRandom Fractal_Preset: sets all of your Fractal Preset to a random one.
