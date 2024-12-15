@@ -1,3 +1,5 @@
+This will turn your world into a fractal. To use this, use any of the FractalWorld Modes that are listed below.
+
 FractalWorldSet ColorPallet: Changes the colors used for painting a fractal.
 
 FractalWorldSet Fractal_Preset: Changes the fractal equation used.
