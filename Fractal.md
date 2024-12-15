@@ -16,3 +16,16 @@ FractalWorldSet Mode: (Any combination of all these work together)
 
 -Fractal_InvertedHeight: Changes the HeightGenerator to make valleys instead of mountains.
 
+FractalWorldSet Setting:
+
+-Fractal_Max_Iterations: Any block with more iterations to calculate than Max_Iterations is stable. (Colored black or ColumnClearer). For 3d fractals, it will just become an air block.
+
+-Fractal_Min_Iterations: Any block with less iterations to calculate than Min_Iterations is stable. (ColumnClearer). For 3d fractals, it will just become an air block.
+
+-Fractal_Scale: Changes the size of the fractal.
+
+-Fractal_Smoothing_Value: Groups together the iterations on the fractal to make it less chaotic.
+
+-Fractal_Power3d: Used for 3d fractals like the mandelbulb. I don't even understand how this works, but it was part of the math, so I added it lol
+
+-Fractal_Initial_Height_Offset: Used for HeightGenerator to determine how high the terrain starts at. The height is Offset + iterations.
