@@ -14,3 +14,4 @@ So Fractalworld is a custom chunk loader, with 3 main features:
 
 -Other Settings for each Mode
 
+Starting with the main settings, you can change how fast the mod loads, and how far it will try to edit the world. These are set with Column Loading Speed and Render Distance. 
