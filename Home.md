@@ -14,4 +14,11 @@ So Fractalworld is a custom chunk loader, with 3 main features:
 
 -Other Settings for each Mode
 
-Starting with the main settings, you can change how fast the mod loads, and how far it will try to edit the world. These are set with Column Loading Speed and Render Distance. 
+The Main Settings control how the mod works, kind of like how Minecraft has an options menu. There are customizable render distances, loading speed, a permanent save feature, and more. The chunks are saved between Minecraft worlds, so if you join a new world, you might want to use FractalWorldReset.
+
+FractalWorld was originally a fractal loader (obviously), but that has branched out into a lot more. Once you have your main settings picked out, you can choose what Mode to set the fractal loader to. There are fractals, symmetrifiers, cellular automata, and other crazy modes, some of which can be used together. Each page has a mode, with it's own custom settings to select for it.
+
+Once you have your main settings, modes, and other settings ready, you can use FractalWorldOn to start loading the world! FractalWorldOff will turn it off, and FractalWorldReset will reset all of the chunks that its saved. If you do not want it to overwrite anything in your world that was already loaded, turn PermaSave on.
+
+If you have any other questions, feel free to join my Discord Server! https://discord.gg/qsbJrBdw5V
+
