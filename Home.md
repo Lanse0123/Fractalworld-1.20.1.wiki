@@ -4,6 +4,8 @@ All of the commands will be listed in their respective page for what part of the
 
 Here is a quick overview of how the mod works, and how to use it in general.
 
+If you don't want to read, here is a YT vid tutorial: https://youtu.be/sr-jc9dCAQ4
+
 /////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 So Fractalworld is a custom chunk loader, with 3 main features:
