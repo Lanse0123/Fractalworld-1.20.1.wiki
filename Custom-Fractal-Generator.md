@@ -8,3 +8,17 @@ Allowed Operators: +, -, *, /, ^ (//TODO - Add % for mod)
 
 Allowed Functions: sin, cos, tan, sqrt, log, exp, abs
 
+To change the equation, use the command /FractalWorldSet customFractalEquation. 
+You will need to use 3 arguements: zxFormula, zyFormula, and EscapeRadius. Each of these must be surrounded by quotation marks like these: " "
+The standard escape radius for most fractals is 4, but this can also be an equation if you want. Keep in mind this might lead to weird results.
+
+Here are a few examples:
+Mandelbrot: "zx*zx - zy*zy + x" "2 * zx * zy + y" "4"
+Burning Ship: "abs(zx)*abs(zx) - abs(zy)*abs(zy) + x" "2 * abs(zx) * abs(zy) + y" "4"
+Cactus: "(zx^3 - 3*zx*zy^2) + ((x - 1) * zx - y * zy) - x" "(3*zx^2*zy - zy^3) + ((x - 1) * zy + y * zx) - y" "4"
+Just a really crazy one: "((zx^3 - 3*zx*zy^2) / (1 + zx*zx + zy*zy)) + x" "((3*zx^2*zy - zy^3) / (1 + zx*zx + zy*zy)) + y" "4000"
+
+Have fun editing them randomly, or for the smart ones, have fun putting in these types of formulas. I might make this work with Z and C eventually, but those were giving me some problems.
+
+
+
