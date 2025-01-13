@@ -4,7 +4,7 @@ In the Fractal presets, there is a preset called "2d_custom_fractal". If you use
 
 Allowed variables: x, y, zx, zy, prevZx, prevZy
 
-Allowed Operators: +, -, *, /, ^ (//TODO - Add % for mod)
+Allowed Operators: +, -, *, /, ^, % (% is for modulous)
 
 Allowed Functions: sin, cos, tan, sqrt, log, exp, abs
 
