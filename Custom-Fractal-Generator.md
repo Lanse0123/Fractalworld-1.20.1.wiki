@@ -6,7 +6,7 @@ Allowed variables: x, y, zx, zy, prevZx, prevZy
 
 Allowed Operators: +, -, *, /, ^, % (% is for modulous)
 
-Allowed Functions: sin, cos, tan, sqrt, log, exp, abs
+Allowed Functions: sin, sinh, asin, cos, cosh, acos, tan, tanh, atan, sqrt, log, exp, abs, ceil, floor, rand, round, toDegrees, toRadians
 
 ------------------------------------------------------------------------------------------------------------------
 
