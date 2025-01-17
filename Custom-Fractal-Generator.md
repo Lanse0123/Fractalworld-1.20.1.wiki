@@ -2,7 +2,7 @@ In the Fractal presets, there is a preset called "2d_custom_fractal". If you use
 
 Video explanation: https://youtu.be/7a5r8Jo8osc
 
-Allowed variables: x, y, zx, zy, prevZx, prevZy
+Allowed variables: x, y, zx, zy, prevZx, prevZy, pi, phi, zeta3, gamma, catalan
 
 Allowed Operators: +, -, *, /, ^, % (% is for modulous)
 
