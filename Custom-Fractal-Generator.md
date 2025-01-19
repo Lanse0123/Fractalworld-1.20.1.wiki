@@ -34,7 +34,7 @@ Something using trig to prove it works: "zx * zx - zy * zy + y + (zx * zx - zy *
 
 Have fun editing the equations randomly, or putting in your own types of formulas. I might make this work with Z and C eventually, but those were giving me some problems. I also plan on making a competition or something on release and making a video with a ton of cool custom fractal presets that people make. If you want to submit a custom fractal preset, there should be a channel in my Discord server for it.
 
-Here is 58 more examples all from this video below. The numbers and order match the video.
+Here is 58 more examples all from this video below. The numbers and order match the video. Thank you Qwertious and Essence_of_Toast for helping!
 
 https://www.youtube.com/watch?v=i54qZL8hEhU
 
@@ -90,41 +90,41 @@ https://www.youtube.com/watch?v=i54qZL8hEhU
 
 26. Mandelbrot but it was Dragged across the floor "zx * zx - zy * zy + 1.5^x" "y + 1.5 * zx * zy" "4"
 
-27.
+27. Power 2 Mandelbrot "zx^3 - 3 * zx * zy^2 + x" "3 * zx^2 * zy - zy^3 + y" "4"
 
-28.
+28. Power 3 Mandelbrot "zx^4 - 6 * zx^2 * zy^2 + zy^4 + x" "4 * zx^3 * zy - 4 * zx * zy^3 + y" "16"
 
-29.
+29. idk lol "(zx + y) * sin(x) + (zx^3)" "zx + cos(y * zy + zx) * (zx + zy)" "4"
 
-30.
+30. Pan "(zx^2 - 3 * zx * zy^3) + ((x + 1) * abs(zx - y * zy) - x)" "abs((3 * zx^2 * zy - zy^3)) + ((x - 1) * abs(zy + y * zx) - y)" "5"
 
-31.
+31. "Watermelon" "sin(zx) * toRadians(zx) - sin(zy) * abs(zy) + x" "2 * cos(zx) * tan(zy) + y" "40"
 
-32.
+32. Neuron "((zx^3 - 3 * zx * zy^2) / (1 + zx * zx + zy * zy)) + x" "((3 * zx^2 * floor(zy - abs(zy^3))) / (1 + ceil(zx * exp(zx)) + zy * zy)) + y * x" "4"
 
-33.
+33. Sunken Ship "zx * zx - zy * abs(zy + x)" "2 * zx * zy * sqrt(abs(x)) + y" "4"
 
-34.
+34. Kamehameha "asin(zx) * abs(zx) - sinh(zy) * abs(zy) % x" "2 * acos(zx) + tanh(zy) + y" "40"
 
-35.
+35. Instability "cos(zx) * ceil(zx) - sin(zy) * abs(zy) + x" "2 * cos(zx) * tan(zy) + y" "400"
 
-36.
+36. Spikey Ship "zx^2-zy^2-(2 * zx * zy+y)+x" "2 * zx^2 * zy+(zx^2-zy^2+x) * zy+y" "4"
 
-37.
+37. Boat "zx + (zy * x) + y" "tan(zx * zy) + y" "4"
 
-38.
+38. The Other Boat "zx + (zy * x) + x" "tan(zx + exp(y) * zy) + y" "4"
 
-39.
+39. Nose + Mustache "(zx^2 - zy^2) * cos(zy) + x" "2 * zx * zy * sin(zx) + y" "4"
 
-40.
+40. B E A N (somehow lost the formula)
 
-41.
+41. Barcode "4 * zx * (1 + round(zx)) + x" "4 * zy * (1 - zy) + y" "4"
 
-42.
+42. Plasma "2^((zx+zy)^2)+x" "sin((zx-zy)^2)+y" "4"
 
-43.
+43. Stereo "sin(zx) - cos(zy) + x" "cos(zx) + sin(zy) + y" "4"
 
-44.
+44. Fat Spaceship "cos(zy * zx) + x - prevZx" "abs(zy^2) * prevZy * x + y" "4"
 
 45.
 
