@@ -42,27 +42,27 @@ https://www.youtube.com/watch?v=i54qZL8hEhU
 
 2. Longbrot "zx^2 - zy^2 + x + sin(x)" "2 * zx * zy + y * cos(y)" "4"
 
-3. Toast "abs(zx)^2 - abs(zy)^2 + x^2" "
+3. Toast "abs(zx)^2 - abs(zy)^2 + x^2" "2 * abs(zx) * abs(zy) + y^3" "1 * exp(x)"
 
-4.
+4. Axium "tan(zy * zx) + x - prevZx" "zy^2 * zx + y" "4"
 
-5.
+5. Stingray Bomber "((zx^3 - 3 * zx * zy^2) / (1 + zx * zx + zy * zy)) + x" "((3 * zx^2 * zy - zy^3) / (1 + abs(zx * zx + zy) * zy)) + y" "4000"
 
-6.
+6. 1st Degree Burned Ship "sin(zx) * round(zx) - sin(zy) * abs(zy) + x" "2 * cos(zx) * abs(zy) + y" "40"
 
-7.
+7. Fabric Grid "4 * zx * (1 - zx) + x" "4 * zy * (1 - zy) + y" "4"
 
-8.
+8. :ScaredLittleOrangeMan: "zx^3 - tan(zy^2) + x * 2" "4 + x * zx * zy + y" "4"
 
-9.
+9. ScaredLittleOrangManItalics "zx^3 - tan(zy^2) + x * 2" "4 + x * zx * zy + y + x" "4"
 
-10.
+10. ScaredLittleSpiderMan "zx^5 - tan(zy^4) + x * 2" "4 + x * zx * zy + y" "4"
 
-11.
+11. oh no "zx^5 - tan(zy^4) + x * 2" "4 + x * zx * zy + y" "40"
 
-12.
+12. Q - Tree "2^zx * sin(zy)+x" "2^zx * cos(zy)+y" "1000"
 
-13.
+13. 
 
 14.
 
