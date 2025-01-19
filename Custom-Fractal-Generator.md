@@ -125,37 +125,33 @@ https://www.youtube.com/watch?v=i54qZL8hEhU
 43. Stereo "sin(zx) - cos(zy) + x" "cos(zx) + sin(zy) + y" "4"
 
 44. Fat Spaceship "cos(zy * zx) + x - prevZx" "abs(zy^2) * prevZy * x + y" "4"
+ 
+45. Music Note "(zx^3 - 3 * zx * zy^2) + ((x - 1) * abs(zx - y * zy) - x)" "abs((3 * zx^2 * zy - zy^3)) + ((x - 1) * zy + y * zx) - y" "4"
 
-45.
+46. Morph Note "(zx^3 - 3 * zx * zy^2) + ((x - 1) * abs(zx - y * zy) - x)" "abs((3 * zx^2 * zy - zy^3)) + ((x - 1) * abs(zy + y * zx) - y)" "5"
 
-46.
+47. Phoenix "zx^2 - zy^2 + x + prevZx * 0.5" "2 * zx * zy + y + prevZy * 0.5" "4"
 
-47.
+48. Spear of Justice "((zx^3 - 3 * zx * zy^3) / (1 + zx * zx + zy * zy)) + x" "((3 * zx^2 * zy - zy^3) / (1 + abs(zx * zx + zy) * zy)) + y" "4000"
 
-48.
+49. Hurricane "zx^5 - zy^5 + x" "-0.000001 * zx^4 * zy + y" "4"
 
-49.
+50. "Finally something without a circular border" "((abs(zx^3 - 3 * zx * zy^2)) / (1 + zx * zx + zy * zy)) + x^1.5 * y / 2" "((2.5 * abs(zx^2 * zy - floor(zy^3))) / (1 + abs(zx * sin(zx) + round(zy)) * zy)) + y" "4"
 
-50.
+51. "Finally something without a circular border" EX "((abs(zx^3 - 3 * zx * zy^2)) / (1 + zx * zx + zy * zy)) + x^1.5 * y / 2" "((2.5 * abs(zx^2 * zy - floor(zy^3))) / (1 + abs(zx * sin(zx) + round(zy)) * zy)) + y" "4000"
 
-51.
+52. Roche Planet "zx^2 - cos(zy * round(zy)) + rand(x)" "2 * asin(zx * zy) + y" "4"
 
-52.
+53. Umbrella "ceil(zx) * zx-floor(zy) * zy+x" "floor(zx) * ceil(zy)+zx * zy+y" "4"
 
-53.
+54. Waves "zx^2-zy^2+sin(x^2)+tan(exp(y))" "ceil(zx)-floor(zy)-tan(y^2)-sin(exp(x))" "4"
 
-54.
+55. Blobular Propulsion "2^(sin(zx+zy)+1)+x" "sin(2^(zx-zy)^2)+y" "4"
 
-55.
+56. Not a FISH "exp(zx)-zy^3+tan(x)+cos(x)+y" "ceil(zx)-floor(zy)+sin(y)+x" "4"
 
-56.
+57. "Modern Art" "zx^2-zy^3+x" "ceil(zx)-floor(zy)+y" "4"
 
-57.
-
-58.
-
-
-
-
+58. "Modern Art 2: Electric Boogaloo" "zx^2-zy^3+x" "ceil(zx)-floor(zy)+sin(y)" "4"
 
 
