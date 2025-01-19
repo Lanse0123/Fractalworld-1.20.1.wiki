@@ -34,5 +34,9 @@ Something using trig to prove it works: "zx * zx - zy * zy + y + (zx * zx - zy *
 
 Have fun editing the equations randomly, or putting in your own types of formulas. I might make this work with Z and C eventually, but those were giving me some problems. I also plan on making a competition or something on release and making a video with a ton of cool custom fractal presets that people make. If you want to submit a custom fractal preset, there should be a channel in my Discord server for it.
 
+Here is 58 more examples all from this video below. The numbers and order match the video.
+
+https://www.youtube.com/watch?v=i54qZL8hEhU
+
 
 
