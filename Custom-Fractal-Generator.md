@@ -76,19 +76,19 @@ https://www.youtube.com/watch?v=i54qZL8hEhU
 
 19. Sauropod "zx^2 - zy^2 + x" "2 * zx * abs(zy) + y" "4"
 
-20.
+20. Cave "(zx^2 - zy^2 + x) * cos(x) + sin(y)" "2 * zx * zy * cos(y) + sin(x)" "4"
 
-21.
+21. Bullet "zx * 2^(zy) + x" "zy * 2^(zx) + y" "4"
 
-22.
+22. Target "((zx^3 - 3 * zx * zy^2) / (1 + zx * zx + zx * zx)) + x" "((3 * zx^2 * zy - zy^3) / (1 + zx * zy + zy * zy)) + y" "4000"
 
-23.
+23. Angelic Box "((zx^3 - 3 * zx * zy^2) / (1 + zx * zx + zy * zy)) + x" "((3 * zx^2 * zy - zy^3) / (1 + log(zx * zx) + zy * zy)) + y" "4"
 
-24.
+24. Shatterwave "tan(zx)-floor(zy)^5+x" "zx!-cos(zx)+y" "4"
 
-25.
+25. Cool Floating Point Error "exp(zx + ceil(zy + y) + x)" "zx + (zy * y)" "4"
 
-26.
+26. Mandelbrot but it was Dragged across the floor "zx * zx - zy * zy + 1.5^x" "y + 1.5 * zx * zy" "4"
 
 27.
 
