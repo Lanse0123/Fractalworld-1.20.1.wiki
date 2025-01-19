@@ -38,11 +38,11 @@ Here is 58 more examples all from this video below. The numbers and order match 
 
 https://www.youtube.com/watch?v=i54qZL8hEhU
 
-1. Rift
+1. Rift "zx^2-zy^2+x" "zy^2-zx^2-y" "4"
 
-2. Longbrot
+2. Longbrot "zx^2 - zy^2 + x + sin(x)" "2 * zx * zy + y * cos(y)" "4"
 
-3.
+3. Toast "abs(zx)^2 - abs(zy)^2 + x^2" "
 
 4.
 
