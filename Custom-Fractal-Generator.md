@@ -62,19 +62,19 @@ https://www.youtube.com/watch?v=i54qZL8hEhU
 
 12. Q - Tree "2^zx * sin(zy)+x" "2^zx * cos(zy)+y" "1000"
 
-13. 
+13. Cosmic Oven "sin(zx) * abs(zx) - sin(zy) * abs(zy) + x" "2 * cos(zx) * abs(zy) + y" "4000"
 
-14.
+14. Yoda "sin(zx) * sin(zx) - sin(zy) * sin(zy) + x" "2 * sin(zx) * sin(zy) + y" "4"
 
-15.
+15. Hershey Kiss "2^(zx)+x" "sin(zy)+y" "4"
 
-16.
+16. The Eye of Fracton "zx + prevZx - zy - prevZy + x" "zx - prevZx + zy - prevZy + y" "4"
 
-17.
+17. Hammerhead Spaceship "((zx^3 - 3 * zx * zy^2) / (1 + zx * zx + zy * zy)) + x" "((3 * zx^2 * floor(zy - zy^3)) / (1 + log(zx * zx) + zy * zy)) + y" "4"
 
-18.
+18. F I S H "(zx-zy)^2+sin(x)" "2^(zx-zy)+cos(y)" "4"
 
-19.
+19. Sauropod "zx^2 - zy^2 + x" "2 * zx * abs(zy) + y" "4"
 
 20.
 
