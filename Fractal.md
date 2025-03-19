@@ -18,6 +18,8 @@ FractalWorldSet Mode: (Any combination of all these work together)
 
 -Fractal_InvertedHeight: Changes the HeightGenerator to make valleys instead of mountains.
 
+-Fractal_AutoZoomScroller: Automatically zooms in on the world for you. Fly up to zoom out, fly down to zoom in.
+
 FractalWorldSet Setting:
 
 -Fractal_Max_Iterations: Any block with more iterations to calculate than Max_Iterations is stable. (Colored black or ColumnClearer). For 3d fractals, it will just become an air block.
